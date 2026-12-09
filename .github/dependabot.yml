@@ -19,6 +19,14 @@ updates:
         update-types:
           - minor
           - patch
+      # These two move major versions together. A stripe-js 10 PR cannot
+      # install while react-stripe-js 6 still requires stripe-js 9.
+      stripe-client:
+        patterns:
+          - "@stripe/stripe-js"
+          - "@stripe/react-stripe-js"
+        update-types:
+          - major
 
   - package-ecosystem: github-actions
     directory: "/"
