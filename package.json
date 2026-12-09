@@ -53,17 +53,18 @@
     "typescript": "^6"
   },
   "overrides": {
-    "dompurify": "3.4.17",
+    "cross-spawn": "7.1.2",
+    "dompurify": "3.5.1",
     "undici": "7.30.2",
     "zod": "4.6.7",
     "@dotenvx/dotenvx": {
       "open": "11.0.4"
     },
     "@ts-morph/common": {
-      "minimatch": "11.0.5"
+      "minimatch": "11.0.12"
     },
     "@typescript-eslint/typescript-estree": {
-      "minimatch": "11.0.5"
+      "minimatch": "11.0.12"
     }
   }
 }
